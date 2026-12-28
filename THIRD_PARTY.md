@@ -1,0 +1,12 @@
+# Компоненты и материалы Unwall 2.0.1
+
+Код Unwall: © 2026 @cniwn, Mozilla Public License 2.0 (LICENSE). Внешние компоненты и материалы сохраняют собственные условия. Этот файл и тексты лицензий входят в пакеты: assets/licenses на Android и licenses в распакованной папке приложения на Windows.
+
+- [Xray-core v26.12.22](https://github.com/XTLS/Xray-core/tree/v26.12.22), MPL-2.0. [Исходники](https://github.com/XTLS/Xray-core/archive/refs/tags/v26.12.22.zip), [бинарные файлы Windows](https://github.com/XTLS/Xray-core/releases/tag/v26.12.22). Сборки ядра не изменены.
+- [AndroidLibXrayLite v26.12.22](https://github.com/2dust/AndroidLibXrayLite/tree/v26.12.22), LGPL-3.0. [Исходники и инструкции сборки](https://github.com/2dust/AndroidLibXrayLite/tree/v26.12.22), [AAR и исходники привязок](https://github.com/2dust/AndroidLibXrayLite/releases/tag/v26.12.22). Тексты лицензий: native/android/LGPL-3.0.txt, GPL-3.0.txt. Чтобы собрать с изменённой библиотекой, после native/deps.py распакуйте свой AAR вместо .work/libv2ray, затем выполните python src/build.py и native/android/build.ps1 с собственным ключом.
+- GeoIP и GeoSite: встроенные файлы из assets указанного AAR. Обновления из [Loyalsoldier/v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat) через jsDelivr. Описание источников и лицензий геоданных приведено в репозитории поставщика.
+- [Wintun](https://www.wintun.net/): неизменённая DLL из Windows-пакета Xray распространяется по условиям Prebuilt Binaries License (Xray-LICENSE-Wintun.txt), отдельно от лицензии кода приложения.
+- [Microsoft.Web.WebView2 SDK 1.0.2903.40](https://www.nuget.org/packages/Microsoft.Web.WebView2/1.0.2903.40): файлы WebView2-LICENSE.txt и WebView2-NOTICE.txt. Среда WebView2 Runtime устанавливается отдельно.
+- [jsQR 1.4.0](https://github.com/cozmo/jsQR), Apache-2.0. [flag-icons 7.3.2](https://github.com/lipis/flag-icons), MIT. Шрифты [Geologica](https://fonts.google.com/specimen/Geologica) и [Days One](https://fonts.google.com/specimen/Days+One), SIL OFL 1.1. Тексты лицензий в src/assets/*.txt.
+- Фоновые изображения: [горы](https://images.unsplash.com/photo-1506905925346-21bda4d32df4), [ночь](https://images.unsplash.com/photo-1519681393784-d120267933ba), [океан](https://images.unsplash.com/photo-1518837695005-2083093ee35b). Кадрирование и конвертация в WebP, [Unsplash License](https://unsplash.com/license).
+- Знак Unwall, основные пиктограммы и пять растровых флагов взяты из предоставленных материалов проекта. Лицензия на код не передаёт права на сторонние марки и иллюстрации.
